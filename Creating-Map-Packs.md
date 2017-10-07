@@ -1,7 +1,7 @@
 To create a map-pack, you must follow these instructions. You will need at least a map file for your map-pack. You can also add custom tilesets to your map-pack, and that will be covered below.  
 
 ## File Setup
-Your map-pack begins with a map data file. On the first line, you must have the path to your tileset. It's good practice to load your tileset from the `tileset` subfolder.## #  On the next line and for as many maps as possible, you must have a plain-text hexadecimal 600-length string. Each one must end with a linebreak. Here's an example.  
+Your map-pack begins with a map data file. On the first line, you must have the path to your tileset. It's good practice to load your tileset from the `tileset` subfolder. On the next line and for as many maps as possible, you must have a plain-text hexadecimal 600-length string. Each one must end with a linebreak. Here's an example.  
 
 ### Sample Map File - maps.bin  
 
