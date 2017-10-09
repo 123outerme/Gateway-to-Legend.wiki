@@ -2,17 +2,14 @@ To create a map-pack, you must follow these instructions. You will need at least
 
 # File Setup  
 ## Map-Pack Header File
-Your map-pack begins with a map-pack data file. On the first line, you must have a map-pack name. On the second, you must have the path to your maps file. ON the third, tileset. It's good practice to load your maps form the `maps` subfolder, the tileset from the `tileset` subfolder, and the saves from the `saves` subfolder. Here's an example.  
+Your map-pack begins with a map-pack data file. On the first line, you must have a map-pack name. On the second, you must have the path to your maps file. On the third, tileset. Finally, on the fourth, the saves location. It's good practice to load your maps form the `maps` subfolder, the tileset from the `tileset` subfolder, and the saves from the `saves` subfolder. Here's an example.  
 
 ### Sample Map-Data File - coolmaps.txt  
 
     1- Cool Maps
     2- maps/map.txt
-    2- tileset/tileset.png
-    3- saves/save.txt
-    4- <hex string>
-    5- <hex string 2>
-    6- <etc.>
+    3- tileset/tileset.png
+    4- saves/save.txt
 
 Or, you can reuse assets like the main save (not recommended) and tileset (recommended for lazy developers) like such:
 ### Sample Map File 2 - remix.bin  
@@ -26,7 +23,7 @@ Or, you can reuse assets like the main save (not recommended) and tileset (recom
 The filenames for the tileset and save may change at any point.
 
 ## Maps  
-Your map-pack must include a map file, obviously. Maps are loaded in like such: first map -> top-most left-most map, second -> top-most next to left-most map, etc. It's good practice to load maps from the `maps` subfolder, like I mentioned, to keep the working space of the game clear (and to make it easier for users to install future map-packs). Maps are in 2-byte (4 hex char) format, the first byte being the event map, the second being the tiles on the ground. Use the map creator to quickly and easily create maps!
+Your map-pack must include a map file, obviously. Maps are loaded in like such: first map -> top-most left-most map, second -> top-most next to left-most map, etc. It's good practice to load maps from the `maps` subfolder, like I mentioned, to keep the working space of the game clear (and to make it easier for users to install future map-packs). Maps are in 2-byte (4 hex char) format, the first byte being the event map, the second being the tiles on the ground. Use the map creator to quickly and easily create maps! To create and add maps to your map-pack, use the Map Pack Creator to build your own map, then copy the hex data outputted either to `output/output.txt` or to the console.
 
 
 ## Custom Tileset
