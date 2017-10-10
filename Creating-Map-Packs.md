@@ -2,7 +2,7 @@ To create a map-pack, you must follow these instructions. You will need at least
 
 # File Setup  
 ## Map-Pack Header File
-Your map-pack begins with a map-pack data file. On the first line, you must have a map-pack name. On the second, you must have the path to your maps file. On the third, tileset, and fourth, saves. On the fifth and sixth lines, you must put the tile ID that corresponds to your player sprite and your cursor sprite, in that order. See [Custom Tileset]() below for more info. It's good practice to load your maps form the `maps` subfolder, the tileset from the `tileset` subfolder, and the saves from the `saves` subfolder. Here's an example.  
+Your map-pack begins with a map-pack data file. On the first line, you must have a map-pack name. On the second, you must have the path to your maps file. On the third, tileset, and fourth, saves. On the fifth and sixth lines, you must put the tile ID that corresponds to your player sprite and your cursor sprite, in that order. See [Custom Tileset](Creating-Map-Packs#finding-the-tile-ids-of-your-sprites) below for more info. It's good practice to load your maps form the `maps` subfolder, the tileset from the `tileset` subfolder, and the saves from the `saves` subfolder. Here's an example.  
 
 ### Sample Map-Data File - coolmaps.txt  
 
