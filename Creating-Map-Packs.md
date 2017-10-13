@@ -31,7 +31,7 @@ Your map-pack must include a map file, obviously. Maps are loaded in like such: 
 
 
 ## Custom Tileset
-Your map-pack can include a custom tileset. Please distribute your tileset with your map-pack. The tileset should be made of **48x48** tiles, and it should be formatted with rows of 8 tiles and columns of 16, so the size of the image of **768 x 384** px. Like I mentioned, you can load your tileset from wherever you want, since you specify the subfolder, but it's highly recommended to put your custom tileset in the `tileset` subfolder.  
+Your map-pack can include a custom tileset. Please distribute your tileset with your map-pack. The tileset should be made of **48x48** tiles, and it should be formatted with rows of 8 tiles and columns of 16, so the size of the image of **768 x 384** px. Like I mentioned, you can load your tileset from wherever you want, since you specify the subfolder, but it's highly recommended to put your custom tileset in the `tileset` subfolder. The hexadecimal color value (`rrggbb`) for transparency is `FF1CC6` (a light purple-pink). The decimal values are `255, 28, 198`.  
 
 ### Finding the Tile IDs of Your Sprites  
 Knowing the tile IDs for your sprites is very important. It's integral to setting up your map pack properly, so that the player and cursor sprites are properly used as the player and cursor, for example. You can use the formula `8 * (column - 1) + row - 1` to find which tile ID a certain tile is. For example, if I have the top-left-most tile, which is in the first column and row, I plug it into the equation, so I would replace `column` and `row` both with 1, giving the following result:  
