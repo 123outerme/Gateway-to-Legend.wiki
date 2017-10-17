@@ -1,4 +1,4 @@
 To install a map pack, download the full map pack from the author. Put the map-pack header file in the `map-packs` subfolder, the .png (which should be a tileset) or .pngs in the `tileset` folder, and any .txt or .bin files in the `maps` folder. The author will likely explain how to install as well, probably in a readme, so follow their instructions above these.
 
 ## Starting Up and Playing Map Packs
-... uh...
+To start and play a map pack, properly install the map pack, then launch Gateway to Legend. Select the Play option, then navigate to the map pack. The title will be displayed on screen, but since the max number of map pack per page is 11, you'll have to press left & right to find the right page your map pack is on. Then, just select that map pack and have fun!
