@@ -1,1 +1,1 @@
-![Game Logo](https://i.imgur.com/5kypYN8.png)
+![Game Logo](https://i.imgur.com/LuF38aH.png)
