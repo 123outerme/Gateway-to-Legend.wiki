@@ -11,6 +11,11 @@ WASD to move your tile cursor. Press Left-Shift to toggle drawing and seeing the
 The output data is outputted to the console as well as to the filepath `output/output.txt`. Copy from either source and put it into your map file.
 
 ## Map-Pack Header Wizard
-#### Note: describe this
+#### Todo: describe this
 
-#### Note: Make this
+#### Todo: Make this helpful
+
+## Script Editor
+#### Todo: describe this
+
+#### Todo: make this
