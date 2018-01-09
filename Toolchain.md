@@ -1,3 +1,5 @@
+To start editing a map-pack, start up the toolchain. You'll come to the load screen, where you can start a new map-pack, load a previous map-pack, or jump in to the last map-pack you edited. After this screen, you get to the tools.
+
 ## Map Creator
 The map creator is an extremely helpful tool that allows mapmakers to actually make their maps. The interface seems simple at first, but there's a few important things that the readme, or this page, will help explain.
 
@@ -11,7 +13,7 @@ WASD to move your tile cursor. Press Left-Shift to toggle drawing and seeing the
 The output data is outputted to the console as well as to the filepath `output/output.txt`. Copy from either source and put it into your map file.
 
 ## Map-Pack Header Wizard
-#### Todo: describe this
+This is the tool that helps you customize your map-pack file, including allowing you to edit any information you've already inputted at creation, and setting up which tiles correspond to which things in-game.
 
 #### Todo: Make this helpful
 
