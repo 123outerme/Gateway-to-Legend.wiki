@@ -61,7 +61,12 @@ Your map-pack can include a custom tileset. Please distribute your tileset with 
 Your map-pack can include a custom save as well. You can save and load custom data to the save file. This lets you load various checkpoints, make sure one-time events have closed, etc. Don't worry about having users install a blank save - the game will automatically create a save file if the specified save file doesn't exist. It's highly recommended to load your save file from the `saves` subdirectory. However, the game will not create any new subdirectories, so make sure that whatever directory you load from, your player has it on their computer. It's highly recommended to use your own savefile, in fact it's almost mandatory. Please try not to load the global save file or any other map-pack's save. More info soon.
 
 ## Scripts
-#### Note: Add explanation of scripts
+A script is a line of data stored into an extraneous file. This line describes a specific behavior that occurs at a certain XY position with WH height and width. These lines describe everything from text-box appearances, boss behavior, warp gate entrance and exit locations, and more
+
+A script line is formatted as such:
+`{type_index, x, y, width, height, extra_data}`
+Although you will never have to study this, since there is a script editor.
+
 
 ### Using the Script Editor
 #### Note: Update with instructions for script editor once that's been written
