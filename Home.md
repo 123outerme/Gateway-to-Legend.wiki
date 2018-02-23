@@ -1,2 +1,4 @@
 Welcome to the Gateway-to-Legend wiki!  
 Gateway to Legend is a new puzzle-RPG I'm developing. Various door-like elements obstruct a clear path, and it's your job to solve such puzzles with many mechanics to consider like doors and switches, teleporters, and more! One major part of this project is its community inclusion! Any player can download and use the mapmaking toolchain to create their own map pack. Anyone can make their own maps, with their own tilemap and local save file. This gives users the creative freedom to reskin Gateway to Legend to their liking!
+
+You can find the official webpage for Gateway to Legend here: https://123outerme.github.io/Gateway-to-Legend/
