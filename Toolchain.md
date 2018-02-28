@@ -22,6 +22,6 @@ This is the tool that helps you customize your map-pack file, including allowing
 When you finish an operation, the map-pack header wizard automatically saves your data to the map-pack.
 
 ## Script Editor
-#### Todo: describe this
+The script editor allows you to place events in the world such as ones that teleport you elsewhere, open doors, or even initiate bosses.
 
-#### Todo: make this
+#### Todo: describe it some more, and how to use it
