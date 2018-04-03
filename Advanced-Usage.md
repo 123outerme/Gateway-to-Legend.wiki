@@ -4,4 +4,4 @@ For example, if that line reads `FPS=80`, then the game will run at its closest 
 If that line reads `FPS=0`, then framecap is disabled and the game will run as fast as your computer lets it. However, code timings are based on milliseconds and not on frames, so everything should happen at the same rate, regardless of the framerate.
 
 ## Accessing Console
-Run `GatewayToLegend.exe -d` in a console of your choice. Doing so will activate debug mode, which will allow you to access the console by pressing `~` in the overworld. You have many choices for commands, which is covered more extensively in the [Console page](Console#commands)
+Run `GatewayToLegend.exe -d` or `GatewayToLegend.exe --debug` in a console of your choice. Doing so will activate debug mode, which will allow you to access the console by pressing `~` in the overworld. You have many choices for commands, which is covered more extensively in the [Console page](Console#commands).
