@@ -1,0 +1,1 @@
+You can find the official webpage for Gateway to Legend here: https://123outerme.github.io/Gateway-to-Legend/
