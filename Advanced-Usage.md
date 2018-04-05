@@ -5,3 +5,6 @@ If that line reads `FPS=0`, then framecap is disabled and the game will run as f
 
 ## Accessing Console
 Run `GatewayToLegend.exe -d` or `GatewayToLegend.exe --debug` in a console of your choice. Doing so will activate debug mode, which will allow you to access the console by pressing `~` in the overworld. You have many choices for commands, which is covered more extensively in the [Console page](Console#commands).
+
+## Sound Test
+At any time, you can access the Sound Test menu under Options -> Sounds. Here you can play back music or sound effects, as much as you like.
