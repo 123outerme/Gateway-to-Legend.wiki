@@ -24,4 +24,6 @@ When you finish an operation, the map-pack header wizard automatically saves you
 ## Script Editor
 The script editor allows you to place events in the world such as ones that teleport you elsewhere, open doors, or even initiate bosses.
 
+Select which type of script you want to add and press `Interact`. Choose the map you want to add the script to, and press `Interact`. 
+
 #### Todo: describe it some more, and how to use it
