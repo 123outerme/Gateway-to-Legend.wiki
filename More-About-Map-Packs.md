@@ -67,5 +67,5 @@ Your map-pack can include a custom save as well. You can save and load custom da
 A script is a line of data stored into an extraneous file. This line describes a specific behavior that occurs at a certain X/Y position with W/H height and width. These lines describe everything from text-box appearances, boss behavior, warp gate entrance and exit locations, and more.
 
 A script line is formatted as such:
-`{type_index, x, y, width, height, extra_data}`
+`{type_index, mapID, x, y, width, height, extra_data}`
 Although you will never have to study this, since there is a script editor.
