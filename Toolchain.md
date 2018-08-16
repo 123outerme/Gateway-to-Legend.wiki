@@ -4,6 +4,8 @@ To start editing a map-pack, start up the toolchain. You use the same keys as th
 * Interact - Left-Shift
 * Attack - Space
 
+For most interfaces with a cursor, you can use your mouse to select locations or options.
+
 ## Map Creator
 The map creator is an extremely helpful tool that allows mapmakers to actually make their maps. The interface seems simple at first, but there's a few important things that the readme, or this page, will help explain.
 
